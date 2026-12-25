@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SlapFirst — Political Satire Arcade</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="top"><a class="brand" href="#arena" aria-label="SlapFirst home"><span class="brand-icon">✋</span> SLAP<span>FIRST</span><i>®</i></a><nav><a class="active" href="#arena">Arena</a><button id="scoresNav">Leaderboard</button><button id="aboutNav">About</button></nav><button id="sound" class="sound" aria-pressed="true">◖)) <span>Sound on</span></button></header>
+<main id="arena">
+<section class="intro"><div><div class="eyebrow"><span class="dot"></span> THE SATIRE ARCADE <span class="line"></span> VOL. 01</div><h1>SLAP FIRST<span class="period">.</span><br>ENJOY<span class="period">.</span></h1></div><div class="intro-note"><span class="asterisk">✳</span><p>A lighthearted, low-poly political arcade.<br>Pick a character. Give a virtual slap.</p></div></section>
+<section class="arena-grid">
+<div class="stage" id="stage"><div class="stage-top"><span><b class="live"></b> LIVE ARENA</span><span id="stageNum">01 / 07</span></div>
+<div class="ghost" aria-hidden="true">SLAP</div><div class="burst" aria-hidden="true"></div>
+<canvas id="scene" aria-label="Interactive low-poly character portrait"></canvas><div id="impact" aria-hidden="true">POW!</div><div id="dialogueCaption" role="status" hidden></div>
+<div class="stage-bottom"><span class="cross">✦</span> POLYGON ARENA <span class="stage-rule"></span> SF / 001</div></div>
+<aside class="panel"><div class="panel-head"><span class="small-label">CHARACTER SELECT</span><span class="target">◎</span></div><div class="selected"><div id="flag" class="flag">🇺🇸</div><div><div id="region" class="small-label">UNITED STATES</div><h2 id="name">Donald Trump</h2></div></div><p id="bio">US President</p>
+<div class="divider"></div><div class="small-label">CHOOSE A CHARACTER</div><div class="choices" id="choices"></div>
+<label class="small-label country-label" for="country">YOUR COUNTRY</label><select id="country"><option value="">Select your country</option></select><div class="hint">Self-reported for the two counters.</div>
+<button id="slap" class="slap"><span>✋ &nbsp; SLAP NOW</span><span>↗</span></button><div class="hint">Click the portrait or press <kbd>SPACE</kbd></div><div class="hint">Trump hits in last minute · <b id="minuteCount">0</b></div>
+<div class="divider"></div><div class="stats"><div><span class="small-label">SAME COUNTRY</span><strong id="sameCount">0</strong></div><div><span class="small-label">OTHER COUNTRIES</span><strong id="otherCount">0</strong></div></div><div class="hint" id="metricStatus">Counts for selected leader</div></aside>
+</section>
+<footer><span>SLAPFIRST © SATIRE ARCADE</span><span class="visit-metric"><img id="visitBadge" alt="Site visits, counted as page loads" hidden><span id="visitStatus">Visit counter</span></span><span>POLITICAL SATIRE · VIRTUAL PLAY ONLY</span></footer>
+</main>
+<dialog id="modal"><div class="modal-head"><span class="small-label">SLAPFIRST ARCADE</span><button id="close" aria-label="Close">×</button></div><h2 id="modalTitle"></h2><div id="modalBody"></div></dialog>
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.js"}}</script>
+<script src="mesh-data.js"></script><script src="site-config.js"></script><script src="data-store.js"></script><script src="milestones.js"></script><script src="scene.js"></script><script type="module" src="three-arena.js"></script></body></html>
